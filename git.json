@@ -25,11 +25,6 @@
     "p_sink_file": "AdventureWorks_Products.csv"
   },
   {
-    "p_rel_url": "ayush-2006-glitch/fabric-data/refs/heads/main/AdventureWorks_Returns.csv",
-    "p_sink_folder": "AdventureWorks_Returns",
-    "p_sink_file": "AdventureWorks_Returns.csv"
-  },
-  {
     "p_rel_url": "ayush-2006-glitch/fabric-data/refs/heads/main/AdventureWorks_Sales_2016.csv",
     "p_sink_folder": "AdventureWorks_Sales_2016",
     "p_sink_file": "AdventureWorks_Sales_2016.csv"
